@@ -1,0 +1,9 @@
+requests==2.34.2
+numpy==2.4.6
+opencv-python-headless==5.0.0.93
+Pillow==12.3.0
+PySide6-Essentials==6.12.1
+uiautomation==2.0.29
+comtypes==1.4.17
+winsdk==1.0.0b10
+dxcam==0.3.0

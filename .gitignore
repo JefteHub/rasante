@@ -1,0 +1,7 @@
+.env
+.env.novo
+.venv311/
+models/
+runtime/
+__pycache__/
+.pytest_cache/
